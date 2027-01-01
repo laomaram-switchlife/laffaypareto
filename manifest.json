@@ -1,0 +1,9 @@
+{
+  "name": "Lafay Pareto 15 min",
+  "short_name": "Lafay 15",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101512",
+  "theme_color": "#101512",
+  "description": "Séance sportive guidée de 15 minutes."
+}
